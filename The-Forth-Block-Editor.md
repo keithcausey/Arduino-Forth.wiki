@@ -1,3 +1,5 @@
 An ancient but easy to implement source code storage format is the "block" editor. The basic unit of storage is a 1024 byte "block" consisting of 16 lines of 64 characters per line. The editor I have implemented will allow editing these "blocks" by viewing them in a 64 by 16 letterbox format. The blocks may be perused in 1kb chunks with each chunk being editable in a standard manner i.e. character insert/delete & line insert/delete etc.
 
 Ultimately this will be replaced with a more standard text editor that will allow the compilation of more standard text files. 
+
+The problems with this editor are manifold but I can name a couple of things that need revision right away. Number 1 ~ (problems with the block editor) Inability to upload and download from a terminal ~ I remedied this with the LHS (left hand spine) format. I may implement it here since that format will obliterate having to unplug an SD card. Here's how that would work.  
