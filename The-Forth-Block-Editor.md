@@ -1,0 +1,1 @@
+An ancient but easy to implement source code storage format is the "block" editor. The basic unit of storage is a 1024 byte "block" consisting of 16 lines of 64 characters. 
